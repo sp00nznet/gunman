@@ -164,6 +164,7 @@ if (-not $p.HasExited) {
     $bmp = New-Object Drawing.Bitmap ($r.R - $r.L), ($r.B - $r.T)
     $g = [Drawing.Graphics]::FromImage($bmp); $dc = $g.GetHdc()
     if ($FromScreen) {
+      # Warning: real/VM desktop only; never with a hidden-desktop/--headless run (it would read the user's screen).
       # DirectDraw output can be invisible to PrintWindow; read what is
       # actually on screen there instead (only valid while it is on top).
       $g.ReleaseHdc($dc)
