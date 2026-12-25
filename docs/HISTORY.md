@@ -78,10 +78,9 @@ The game was briefly shown in a Steam preview at **GDC 2002** but was never rele
 As of 2026, Gunman Chronicles **cannot be legally purchased anywhere**. It is not on Steam, GOG,
 or any digital storefront. Flower himself doesn't fully understand why.
 
-## The Abandonware Era
+## Preservation
 
 With no legal purchase option, Gunman Chronicles has become a preservation concern:
-- Available on **Internet Archive** and abandonware sites
 - The game's prototypes and development materials have been archived
 - A small but dedicated community keeps it alive through modding and compatibility patches
 
@@ -90,4 +89,3 @@ With no legal purchase option, Gunman Chronicles has become a preservation conce
 - [PC Gamer Interview with Herb Flower (2025)](https://www.pcgamer.com/games/fps/what-happened-to-the-creator-of-gunman-chronicles-valves-forgotten-fps-my-relationship-with-gabe-didnt-really-go-that-great/)
 - [Wikipedia: Gunman Chronicles](https://en.wikipedia.org/wiki/Gunman_Chronicles)
 - [Valve Developer Community Wiki](https://developer.valvesoftware.com/wiki/Gunman_Chronicles)
-- [Internet Archive: Gunman Chronicles Prototypes](https://archive.org/details/gunman-chronicles-prototypes)

@@ -27,11 +27,9 @@ A survey of all known projects attempting to make Gunman Chronicles playable in 
 
 ## 3. HLSourceHub Archive
 
-- **URL:** https://github.com/HLSourceHub/goldsrc-gunman_chronicles
 - **Approach:** Game files preservation
 - **Status:** 2 commits (Dec 2024), effectively dormant
-- **Notes:** Contains `rewolf/` directory and a batch launcher. The large `pak0.pak` is in
-  the releases section, not the repo itself. Preservation effort, not a technical fix.
+- **Notes:** Contains `rewolf/` directory and a batch launcher. Preservation effort, not a technical fix.
 
 ## 4. Steam Conversion Patch
 
@@ -42,7 +40,6 @@ A survey of all known projects attempting to make Gunman Chronicles playable in 
 
 ## 5. Collection Chamber Package
 
-- **URL:** https://collectionchamber.blogspot.com/p/gunman-chronicles.html
 - **Approach:** Pre-configured installer with compatibility fixes for modern Windows
 - **Status:** Available
 - **Notes:** Convenience package. Uses Xash3D under the hood with pre-configured settings.
